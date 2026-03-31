@@ -11,3 +11,5 @@ task5
 completed
 task6
 completed
+task7
+completed
