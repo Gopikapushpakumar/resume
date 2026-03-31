@@ -9,3 +9,5 @@ task4
 completed
 task5
 completed
+task6
+completed
