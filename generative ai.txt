@@ -5,3 +5,5 @@ task2
 completed
 task3
 completed
+task4
+completed
