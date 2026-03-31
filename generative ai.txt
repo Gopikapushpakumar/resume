@@ -1,3 +1,5 @@
 1 generative ai
 task1
 completed
+task2
+completed
